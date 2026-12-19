@@ -182,7 +182,7 @@ export default function ResetPasswordPage() {
       <div className="w-full max-w-md">
         {/* Header */}
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-black text-primary">EBN NETWORK</h1>
+          <h1 className="text-2xl font-black text-primary">EB2N</h1>
           <p className="text-text-muted mt-1 text-sm">Réinitialisation du mot de passe</p>
         </div>
 

@@ -73,20 +73,20 @@ const OPPORTUNITE = [
 ];
 
 const TEMOIGNAGES = [
-  { nom: 'Marie K.', ville: 'Goma', role: 'Ambassadrice Niveau Or', texte: "Grâce à EBN, j'ai pu bâtir un réseau de plus de 20 partenaires en 6 mois. La transparence du système m'a convaincue dès le départ." },
+  { nom: 'Marie K.', ville: 'Goma', role: 'Ambassadrice Niveau Or', texte: "Grâce à EB2N, j'ai pu bâtir un réseau de plus de 20 partenaires en 6 mois. La transparence du système m'a convaincue dès le départ." },
   { nom: 'Patrick M.', ville: 'Bukavu', role: 'Distributeur Bronze', texte: 'Le système de caisse a changé la gestion de ma boutique. Je vois mes ventes en temps réel, même depuis mon téléphone.' },
   { nom: 'Sarah N.', ville: 'Kinshasa', role: 'Ambassadrice Argent', texte: "Ce qui m'a convaincue, c'est la clarté : chaque commission est visible dans mon portefeuille. Aucune surprise." },
 ];
 
 const ETAPES = [
-  { n: '1', titre: 'Contactez-nous', desc: 'Par WhatsApp ou via le formulaire. Un conseiller EBN vous répond sous 24h.' },
+  { n: '1', titre: 'Contactez-nous', desc: 'Par WhatsApp ou via le formulaire. Un conseiller EB2N vous répond sous 24h.' },
   { n: '2', titre: 'Inscription en boutique', desc: "Rendez-vous dans l'une de nos boutiques à Goma, Bukavu ou Kinshasa : formation et activation du compte." },
   { n: '3', titre: 'Parrainez 4 personnes', desc: 'Chaque personne que vous amenez occupe une position dans votre matrice et génère une commission.' },
   { n: '4', titre: 'Montez les niveaux', desc: 'Matrice complète = commission versée et promotion au niveau suivant.' },
 ];
 
-const WHATSAPP_LINK = 'https://wa.me/243974752784?text=Bonjour%20EBN%20!%20Je%20souhaite%20en%20savoir%20plus%20sur%20votre%20programme.';
-const WHATSAPP_NUMBER = '+243 974 752 784';
+const WHATSAPP_LINK = 'https://wa.me/243974752734?text=Bonjour%20EB2N%20!%20Je%20souhaite%20en%20savoir%20plus%20sur%20votre%20programme.';
+const WHATSAPP_NUMBER = '+243 974 752 734';
 
 const WA_PATH = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z';
 
@@ -117,7 +117,7 @@ function ContactForm() {
     return (
       <div className="lp-form-success" role="status">
         <h3 className="lp-success-title">Message reçu</h3>
-        <p className="lp-success-desc">Merci {form.nom}. Un conseiller EBN vous contactera sous 24h au {form.telephone}.</p>
+        <p className="lp-success-desc">Merci {form.nom}. Un conseiller EB2N vous contactera sous 24h au {form.telephone}.</p>
       </div>
     );
   }
@@ -373,8 +373,8 @@ export default function HomePage() {
   return (
     <>
       <PageSEO
-        fullTitle="EBN Network — Entreprise Bénie Network, réseau commercial en RDC"
-        description="Entreprise Bénie Network (EBN) : boutiques à Goma, Bukavu et Kinshasa, formation à l'inscription et plan de rémunération publié à 8 niveaux."
+        fullTitle="EB2N — Entreprise Bénie Nation Network, réseau commercial en RDC"
+        description="Entreprise Bénie Nation Network (EB2N) : boutiques à Goma, Bukavu et Kinshasa, formation à l'inscription et plan de rémunération publié à 8 niveaux."
         canonical="/"
         ogType="website"
       />
@@ -385,24 +385,24 @@ export default function HomePage() {
             {
               '@type': 'Organization',
               '@id': `${SITE_URL}/#organization`,
-              'name': 'Entreprise Bénie Network sarl',
-              'alternateName': 'EBN Network',
+              'name': 'Entreprise Bénie Nation Network sarl',
+              'alternateName': 'EB2N',
               'url': SITE_URL,
               'logo': `${SITE_URL}/assets/logo-ebn.png`,
               'description': `Réseau de marketing relationnel — siège social à ${SIEGE.libelle}, boutiques en RDC.`,
               'address': { '@type': 'PostalAddress', 'addressCountry': SIEGE.codePays, 'addressLocality': SIEGE.ville },
               'location': IMPLANTATIONS.slice(1).map(s => ({
                 '@type': 'Place',
-                'name': `EBN ${s.lieu}`,
+                'name': `EB2N ${s.lieu}`,
                 'address': { '@type': 'PostalAddress', 'addressCountry': 'CD', 'addressLocality': s.lieu },
               })),
               'areaServed': ['Russie', 'Goma', 'Bukavu', 'Kinshasa', 'Grands Lacs'],
-              'contactPoint': { '@type': 'ContactPoint', 'contactType': 'customer service', 'telephone': '+243974752784', 'availableLanguage': ['French'] },
-              'sameAs': ['https://wa.me/243974752784'],
+              'contactPoint': { '@type': 'ContactPoint', 'contactType': 'customer service', 'telephone': '+243974752734', 'availableLanguage': ['French'] },
+              'sameAs': ['https://wa.me/243974752734'],
             },
             {
               '@type': 'WebSite',
-              'name': 'EBN Network',
+              'name': 'EB2N',
               'url': SITE_URL,
               'inLanguage': 'fr',
               'publisher': { '@id': `${SITE_URL}/#organization` },
@@ -414,16 +414,16 @@ export default function HomePage() {
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       <div className="lp">
-        <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="lp-wa-float" aria-label="Contacter EBN sur WhatsApp">
+        <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="lp-wa-float" aria-label="Contacter EB2N sur WhatsApp">
           <WhatsAppIcon size={26} />
         </a>
 
         {/* NAV */}
         <header className="lp-nav">
           <div className="lp-wrap lp-nav-bar">
-            <a href="/" className="lp-brand" aria-label="Entreprise Bénie Network - Accueil">
+            <a href="/" className="lp-brand" aria-label="Entreprise Bénie Nation Network - Accueil">
               <img src="/assets/logo-ebn.png" alt="" />
-              <span className="lp-brand-name">EBN <span>Network</span></span>
+              <span className="lp-brand-name">EB<span>2N</span></span>
             </a>
             <nav className="lp-nav-links" aria-label="Navigation principale">
               {NAV.map(n => <a key={n.id} href={`#${n.id}`} className="lp-nav-link" onClick={scrollTo(n.id)}>{n.label}</a>)}
@@ -454,10 +454,10 @@ export default function HomePage() {
           <section className="lp-hero" aria-labelledby="lp-hero-title">
             <div className="lp-wrap lp-hero-grid">
               <div>
-                <p className="lp-label">Entreprise Bénie Network</p>
+                <p className="lp-label">Entreprise Bénie Nation Network</p>
                 <h1 id="lp-hero-title" className="lp-h1">Un réseau commercial bâti sur des produits réels.</h1>
                 <p className="lp-hero-sub">
-                  EBN accompagne commerçants et entrepreneurs en RDC : des boutiques à Goma, Bukavu
+                  EB2N accompagne commerçants et entrepreneurs en RDC : des boutiques à Goma, Bukavu
                   et Kinshasa, une formation à l'inscription et un plan de rémunération publié,
                   consultable à tout moment.
                 </p>
@@ -482,7 +482,7 @@ export default function HomePage() {
                 <p className="lp-label">À propos</p>
                 <h2 id="lp-about-title" className="lp-h2">Une entreprise russe, au service du commerce en RDC.</h2>
                 <p className="lp-p">
-                  Entreprise Bénie Network est une société de marketing relationnel dont le siège social
+                  Entreprise Bénie Nation Network est une société de marketing relationnel dont le siège social
                   est établi à {SIEGE.libelle}. Ses équipes opérationnelles travaillent en République
                   démocratique du Congo, au plus près des membres.
                 </p>
@@ -515,7 +515,7 @@ export default function HomePage() {
                 <div className="lp-figure-img lp-ratio-43">
                   <Photo src={photo('1541447271487-09612b3f49f7')} alt={`Tours du quartier d'affaires de ${SIEGE.ville}`} />
                 </div>
-                <figcaption>{SIEGE.ville}, siège social d'EBN.</figcaption>
+                <figcaption>{SIEGE.ville}, siège social d'EB2N.</figcaption>
               </figure>
               <div>
                 <p className="lp-label">Implantations</p>
@@ -549,7 +549,7 @@ export default function HomePage() {
                 <p className="lp-label">Notre offre</p>
                 <h2 id="lp-prod-title" className="lp-h2">Des produits, une formation, un réseau.</h2>
                 <p className="lp-p">
-                  Chez EBN, le marketing relationnel commence par une valeur réelle : des produits utiles,
+                  Chez EB2N, le marketing relationnel commence par une valeur réelle : des produits utiles,
                   une communauté engagée et un accompagnement pour grandir durablement.
                 </p>
               </div>
@@ -587,7 +587,7 @@ export default function HomePage() {
               </div>
               <div className="lp-table-wrap">
                 <table className="lp-table">
-                  <caption className="lp-visually-hidden">Barème des 8 niveaux de carrière EBN</caption>
+                  <caption className="lp-visually-hidden">Barème des 8 niveaux de carrière EB2N</caption>
                   <thead>
                     <tr>
                       <th scope="col">Niveau</th>
@@ -629,7 +629,7 @@ export default function HomePage() {
             <div className="lp-wrap lp-quotes">
               <figure className="lp-figure">
                 <div className="lp-figure-img">
-                  <Photo src="/assets/temoignage-900.jpg" alt="Partenaire EBN présentant des pagnes" />
+                  <Photo src="/assets/temoignage-900.jpg" alt="Partenaire EB2N présentant des pagnes" />
                 </div>
                 <figcaption>Les pagnes, premier bonus du niveau Builder.</figcaption>
               </figure>
@@ -717,10 +717,10 @@ export default function HomePage() {
               <div>
                 <div className="lp-brand" style={{ marginBottom: 14 }}>
                   <img src="/assets/logo-ebn.png" alt="" />
-                  <span className="lp-brand-name">EBN <span>Network</span></span>
+                  <span className="lp-brand-name">EB<span>2N</span></span>
                 </div>
                 <p className="lp-small" style={{ maxWidth: 320 }}>
-                  Entreprise Bénie Network — réseau de marketing relationnel. Produits et services
+                  Entreprise Bénie Nation Network — réseau de marketing relationnel. Produits et services
                   réels, plan de rémunération transparent.
                 </p>
               </div>
@@ -747,13 +747,13 @@ export default function HomePage() {
               </div>
             </div>
             <div className="lp-footer-legal">
-              <span>Entreprise Bénie Network · Siège social : {SIEGE.libelle}. Les résultats varient selon l'engagement ; aucune garantie de revenu.</span>
+              <span>Entreprise Bénie Nation Network · Siège social : {SIEGE.libelle}. Les résultats varient selon l'engagement ; aucune garantie de revenu.</span>
               <nav className="lp-legal-links" aria-label="Informations légales">
                 <Link to="/legal/mentions-legales">Mentions légales</Link>
                 <Link to="/legal/confidentialite">Confidentialité</Link>
                 <Link to="/legal/conditions">Conditions générales</Link>
                 <Link to="/legal/cookies">Cookies</Link>
-                <span>© {new Date().getFullYear()} EBN Network</span>
+                <span>© {new Date().getFullYear()} EB2N</span>
               </nav>
             </div>
           </div>

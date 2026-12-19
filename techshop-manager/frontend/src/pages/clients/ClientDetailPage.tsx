@@ -126,7 +126,7 @@ export default function ClientDetailPage() {
 
       // Récupère le produit depuis la première vente (vente d'activation)
       const premiereVente = client.ventes?.[0];
-      const produitNom = premiereVente?.lignes?.[0]?.produitNom ?? 'Produit EBN Network';
+      const produitNom = premiereVente?.lignes?.[0]?.produitNom ?? 'Produit EB2N';
       const produitPrix = Number(activation?.montant ?? premiereVente?.montantNet ?? 0);
 
       const ficheData: FicheAdhesionData = {

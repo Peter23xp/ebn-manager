@@ -197,7 +197,7 @@ export default function EcrituresOhadaPage() {
 
         {/* Pied */}
         <div className="border-t border-border pt-4 text-[11px] text-text-muted text-center">
-          <p>Conforme au Plan Comptable OHADA (SYSCOHADA) — EBN Network</p>
+          <p>Conforme au Plan Comptable OHADA (SYSCOHADA) — EB2N</p>
         </div>
       </div>
     </div>

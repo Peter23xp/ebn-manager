@@ -12,10 +12,10 @@ import cookies from '@/content/legal/cookies.md?raw';
 
 /** Documents juridiques publics. Le Markdown de src/content/legal est la source unique. */
 export const LEGAL_DOCS = [
-  { slug: 'mentions-legales', titre: 'Mentions légales', description: "Éditeur du site, siège social, hébergement et propriété intellectuelle d'EBN Network.", source: mentions },
-  { slug: 'confidentialite', titre: 'Politique de confidentialité', description: 'Données collectées par EBN Network, finalités, prestataires, durées de conservation et droits des personnes (loi russe 152-FZ).', source: confidentialite },
-  { slug: 'conditions', titre: "Conditions générales", description: "Conditions d'utilisation du service et d'adhésion au programme de parrainage EBN Network.", source: conditions },
-  { slug: 'cookies', titre: 'Politique cookies', description: 'Cookies et stockage local strictement nécessaires utilisés par EBN Network.', source: cookies },
+  { slug: 'mentions-legales', titre: 'Mentions légales', description: "Éditeur du site, siège social, hébergement et propriété intellectuelle d'EB2N.", source: mentions },
+  { slug: 'confidentialite', titre: 'Politique de confidentialité', description: 'Données collectées par EB2N, finalités, prestataires, durées de conservation et droits des personnes (loi russe 152-FZ).', source: confidentialite },
+  { slug: 'conditions', titre: "Conditions générales", description: "Conditions d'utilisation du service et d'adhésion au programme de parrainage EB2N.", source: conditions },
+  { slug: 'cookies', titre: 'Politique cookies', description: 'Cookies et stockage local strictement nécessaires utilisés par EB2N.', source: cookies },
 ] as const;
 
 const CSS = `
@@ -84,9 +84,9 @@ export default function LegalPage() {
 
       <header className="lg-top">
         <div className="lg-wrap">
-          <Link to="/" className="lg-brand" aria-label="EBN Network - Accueil">
+          <Link to="/" className="lg-brand" aria-label="EB2N - Accueil">
             <img src="/assets/logo-ebn.png" alt="" />
-            <span className="lg-brand-name">EBN <span>Network</span></span>
+            <span className="lg-brand-name">EB<span>2N</span></span>
           </Link>
           <Link to="/" className="lg-back">← Retour au site</Link>
         </div>
@@ -109,7 +109,7 @@ export default function LegalPage() {
       <footer className="lg-foot">
         <div className="lg-wrap">
           <span>Siège social : {SIEGE.libelle}</span>
-          <span>© {new Date().getFullYear()} EBN Network</span>
+          <span>© {new Date().getFullYear()} EB2N</span>
         </div>
       </footer>
     </div>

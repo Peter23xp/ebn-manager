@@ -296,7 +296,7 @@ export function FicheAdhesionPDF({ data }: { data: FicheAdhesionData }) {
           <Image src={LOGO_URL} style={styles.logo} />
           <View style={styles.companyBlock}>
             <Text style={styles.companyName}>
-              ENTREPRISE BÉNIE{' '}
+              ENTREPRISE BÉNIE NATION{' '}
               <Text style={styles.companyNameAccent}>NETWORK</Text>
             </Text>
             <Text style={styles.companyMeta}>
@@ -431,7 +431,7 @@ export function FicheAdhesionPDF({ data }: { data: FicheAdhesionData }) {
               Le membre a atteint les points de satisfaction (100 points),{' '}
             </Text>
             Désormais membre officiel de{' '}
-            <Text style={styles.satBold}>EBN NETWORK</Text>
+            <Text style={styles.satBold}>EB2N</Text>
           </Text>
         </View>
 

@@ -120,9 +120,9 @@ export function AuthShell({ label, title, subtitle, photo, switchLink, banner, c
 
       <main className="au-main">
         <div className="au-top">
-          <Link to="/" className="au-brand" aria-label="EBN Network - Accueil">
+          <Link to="/" className="au-brand" aria-label="EB2N - Accueil">
             <img src="/assets/logo-ebn.png" alt="" />
-            <span className="au-brand-name">EBN <span>Network</span></span>
+            <span className="au-brand-name">EB<span>2N</span></span>
           </Link>
           <Link to="/" className="au-back">← Retour au site</Link>
         </div>
@@ -147,7 +147,7 @@ export function AuthShell({ label, title, subtitle, photo, switchLink, banner, c
         </nav>
         <div className="au-foot">
           <span>Siège social : {SIEGE.libelle}</span>
-          <span>© {year} EBN Network</span>
+          <span>© {year} EB2N</span>
         </div>
       </main>
     </div>

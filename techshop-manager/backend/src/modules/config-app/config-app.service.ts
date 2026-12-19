@@ -112,7 +112,7 @@ export class ConfigAppService {
     if (!config?.smsApiKey || !config?.smsUsername) {
       return { success: false, message: 'SMS non configuré. Veuillez renseigner API Key et Username.' };
     }
-    console.log(`[TEST SMS] → ${phone}: "Test SMS depuis EBN Network Manager"`);
+    console.log(`[TEST SMS] → ${phone}: "Test SMS depuis EB2N Manager"`);
     return { success: true, message: `SMS de test envoyé à ${phone}` };
   }
 

@@ -38,7 +38,7 @@ export default function MlmLevelsPage() {
         <div>
           <h1 className="text-page-title text-primary">Plan de carrière</h1>
           <p className="text-xs text-text-muted mt-0.5">
-            Les 8 niveaux du parcours EBN Network — Builder → Crown Ambassadeur
+            Les 8 niveaux du parcours EB2N — Builder → Crown Ambassadeur
           </p>
         </div>
       </div>

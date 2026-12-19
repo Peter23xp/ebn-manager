@@ -37,7 +37,7 @@ export class PortalAuthService {
       throw new UnauthorizedException({
         error: {
           code: 'CLIENT_NOT_ACTIVE',
-          message: "Votre compte n'est pas encore activé. Contactez votre agent EBN Network.",
+          message: "Votre compte n'est pas encore activé. Contactez votre agent EB2N.",
         },
       });
     }
@@ -56,7 +56,7 @@ export class PortalAuthService {
       throw new UnauthorizedException({
         error: {
           code: 'PIN_NOT_SET',
-          message: 'Aucun PIN configuré. Contactez votre agent EBN Network.',
+          message: 'Aucun PIN configuré. Contactez votre agent EB2N.',
         },
       });
     }

@@ -46,7 +46,7 @@ async function bootstrap() {
 
   const port = config.get<number>('PORT', 3000);
   await app.listen(port);
-  console.log(`EBN Network API running on port ${port}`);
+  console.log(`EB2N API running on port ${port}`);
 }
 
 bootstrap();

@@ -73,7 +73,7 @@ async function main() {
   console.log('⚠️   NE PAS EXÉCUTER EN PRODUCTION !');
   console.log('⚠️  ============================================================');
   console.log('');
-  console.log('🌱 Démarrage du seed enrichi EBN Network (Format Matricule AAAAMJXXXX)...');
+  console.log('🌱 Démarrage du seed enrichi EB2N (Format Matricule AAAAMJXXXX)...');
 
   // ============================================
   // 1. SITES (Goma, Bukavu, Kinshasa)
@@ -82,10 +82,10 @@ async function main() {
 
   const siteGoma = await prisma.site.upsert({
     where: { id: 'site-goma-001' },
-    update: { nom: 'EBN Network Goma', ville: 'Goma', adresse: 'Avenue du Commerce, Goma, Nord-Kivu', actif: true },
+    update: { nom: 'EB2N Goma', ville: 'Goma', adresse: 'Avenue du Commerce, Goma, Nord-Kivu', actif: true },
     create: {
       id: 'site-goma-001',
-      nom: 'EBN Network Goma',
+      nom: 'EB2N Goma',
       ville: 'Goma',
       adresse: 'Avenue du Commerce, Goma, Nord-Kivu',
       actif: true,
@@ -94,10 +94,10 @@ async function main() {
 
   const siteBukavu = await prisma.site.upsert({
     where: { id: 'site-bukavu-001' },
-    update: { nom: 'EBN Network Bukavu', ville: 'Bukavu', adresse: 'Boulevard Patrice Lumumba, Bukavu, Sud-Kivu', actif: true },
+    update: { nom: 'EB2N Bukavu', ville: 'Bukavu', adresse: 'Boulevard Patrice Lumumba, Bukavu, Sud-Kivu', actif: true },
     create: {
       id: 'site-bukavu-001',
-      nom: 'EBN Network Bukavu',
+      nom: 'EB2N Bukavu',
       ville: 'Bukavu',
       adresse: 'Boulevard Patrice Lumumba, Bukavu, Sud-Kivu',
       actif: true,
@@ -106,10 +106,10 @@ async function main() {
 
   const siteKinshasa = await prisma.site.upsert({
     where: { id: 'site-kinshasa-001' },
-    update: { nom: 'EBN Network Kinshasa', ville: 'Kinshasa', adresse: 'Avenue Kasa-Vubu, Gombe, Kinshasa', actif: true },
+    update: { nom: 'EB2N Kinshasa', ville: 'Kinshasa', adresse: 'Avenue Kasa-Vubu, Gombe, Kinshasa', actif: true },
     create: {
       id: 'site-kinshasa-001',
-      nom: 'EBN Network Kinshasa',
+      nom: 'EB2N Kinshasa',
       ville: 'Kinshasa',
       adresse: 'Avenue Kasa-Vubu, Gombe, Kinshasa',
       actif: true,
@@ -311,15 +311,15 @@ async function main() {
   console.log('📦 5. Création des produits et gestion des stocks...');
 
   const produitsData = [
-    { sku: 'PROD-RECIT-01', nom: 'Récit d\'Adhésion EBN Network', categorie: 'Adhésion', description: 'Livret d\'adhésion officiel et carte membre EBN', prixAchat: 10000, prixVente: 25000 },
-    { sku: 'PROD-PACK-01',  nom: 'Pack Starter Santé EBN', categorie: 'Packs', description: 'Pack de démarrage contenant 3 compléments bio', prixAchat: 45000, prixVente: 75000 },
-    { sku: 'PROD-PACK-02',  nom: 'Pack Business EBN Premium', categorie: 'Packs', description: 'Pack complet avec échantillons, produits et supports', prixAchat: 120000, prixVente: 180000 },
+    { sku: 'PROD-RECIT-01', nom: 'Récit d\'Adhésion EB2N', categorie: 'Adhésion', description: 'Livret d\'adhésion officiel et carte membre EB2N', prixAchat: 10000, prixVente: 25000 },
+    { sku: 'PROD-PACK-01',  nom: 'Pack Starter Santé EB2N', categorie: 'Packs', description: 'Pack de démarrage contenant 3 compléments bio', prixAchat: 45000, prixVente: 75000 },
+    { sku: 'PROD-PACK-02',  nom: 'Pack Business EB2N Premium', categorie: 'Packs', description: 'Pack complet avec échantillons, produits et supports', prixAchat: 120000, prixVente: 180000 },
     { sku: 'PROD-BIO-01',   nom: 'Spiruline Pure Bio 100g', categorie: 'Compléments', description: 'Super-aliment riche en protéines et fer', prixAchat: 15000, prixVente: 28000 },
     { sku: 'PROD-BIO-02',   nom: 'Thé Vert Détox & Minceur', categorie: 'Compléments', description: 'Infusion antioxydante aux herbes naturelles', prixAchat: 8000, prixVente: 16000 },
     { sku: 'PROD-BIO-03',   nom: 'Gélules Ginseng & Vitalité', categorie: 'Compléments', description: 'Renforce le tonus physique et mental', prixAchat: 22000, prixVente: 40000 },
     { sku: 'PROD-COS-01',   nom: 'Savon Noir Purifiant Bio', categorie: 'Cosmétiques', description: 'Soin dermatologique purifiant pour le visage et corps', prixAchat: 4000, prixVente: 8500 },
     { sku: 'PROD-COS-02',   nom: 'Crème Hydratante Karité & Aloé', categorie: 'Cosmétiques', description: 'Nourrit intensément et protège la peau', prixAchat: 14000, prixVente: 26000 },
-    { sku: 'PROD-MED-01',   nom: 'Tensiomètre Électronique EBN', categorie: 'Équipements', description: 'Appareil médical de suivi de tension artérielle', prixAchat: 65000, prixVente: 110000 },
+    { sku: 'PROD-MED-01',   nom: 'Tensiomètre Électronique EB2N', categorie: 'Équipements', description: 'Appareil médical de suivi de tension artérielle', prixAchat: 65000, prixVente: 110000 },
   ];
 
   const dbProduits: Record<string, any> = {};
@@ -874,7 +874,7 @@ async function main() {
       ticketRef: 'TCK-202608-001',
       nom: 'Justin KASONGO',
       email: 'justin.kasongo@ebnnetwork.cd',
-      siteNom: 'EBN Network Goma',
+      siteNom: 'EB2N Goma',
       role: 'Gérant',
       type: TicketType.QUESTION,
       sujet: 'Question sur la synchronisation des stocks entre Goma et Bukavu',
@@ -884,7 +884,7 @@ async function main() {
       ticketRef: 'TCK-202608-002',
       nom: 'Aline MUGISHO',
       email: 'aline.mugisho@ebnnetwork.cd',
-      siteNom: 'EBN Network Bukavu',
+      siteNom: 'EB2N Bukavu',
       role: 'Gérant',
       type: TicketType.SUGGESTION,
       sujet: 'Ajout de moyens de paiement locaux supplémentaires',
@@ -894,7 +894,7 @@ async function main() {
       ticketRef: 'TCK-202608-003',
       nom: 'David CIRHUZA',
       email: 'david.cirhuza@ebnnetwork.cd',
-      siteNom: 'EBN Network Goma',
+      siteNom: 'EB2N Goma',
       role: 'Agent Commercial',
       type: TicketType.CONFIG,
       sujet: 'Demande de configuration d\'une nouvelle imprimante de reçus thermique 80mm',
@@ -923,7 +923,7 @@ async function main() {
       data: {
         smsApiKey: null,
         smsUsername: null,
-        smsSenderId: 'EBN Network',
+        smsSenderId: 'EB2N',
         matriculeExterneActif: false,
         matriculeRegex: null,
         dureeSectionHeures: 8,
@@ -937,7 +937,7 @@ async function main() {
   // RÉSUMÉ FINAL
   // ============================================
   console.log('\n======================================================');
-  console.log('🎉 SEED COMPLET EBN NETWORK TERMINÉ AVEC SUCCÈS !');
+  console.log('🎉 SEED COMPLET EB2N TERMINÉ AVEC SUCCÈS !');
   console.log('======================================================');
   console.log('📊 Données prêtes pour tous les écrans :');
   console.log('  • Sites (3)         : Goma, Bukavu, Kinshasa');

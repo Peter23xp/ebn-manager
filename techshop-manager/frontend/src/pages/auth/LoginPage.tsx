@@ -231,7 +231,7 @@ export default function LoginPage() {
 
           <p className="au-note">
             <span className={cn('au-status', !isOnline && 'off')}><i aria-hidden />{isOnline ? 'En ligne' : 'Hors-ligne'}</span>
-            {' · '}Connexion chiffrée, réservée au personnel EBN.
+            {' · '}Connexion chiffrée, réservée au personnel EB2N.
           </p>
 
           {!isOnline && (

@@ -6,7 +6,7 @@ Informations publiées conformément à la loi fédérale n° 149-FZ « sur l'in
 
 ## Éditeur du site
 
-- Dénomination : OOO « Entreprise Bénie Network » (ООО « Энтерпрайз Бени Нетворк »)
+- Dénomination : OOO « Entreprise Bénie Nation Network » (ООО « Энтерпрайз Бени Нейшн Нетворк »)
 - Forme juridique : société à responsabilité limitée (OOO)
 - Siège social : ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie
 - OGRN (numéro d'immatriculation d'État) : 1027700000000
@@ -14,12 +14,12 @@ Informations publiées conformément à la loi fédérale n° 149-FZ « sur l'in
 - KPP : 770001001
 - Opérateur de données personnelles : registre de Roskomnadzor n° 77-00-000000
 - E-mail : bagalwatibuka182@gmail.com
-- WhatsApp : +243 974 752 784
+- WhatsApp : +243 974 752 734
 - Responsable de la publication : Séraphin Bagalwa, gérant
 
 ## Activités en République démocratique du Congo
 
-Les boutiques EBN de Goma, Bukavu et Kinshasa sont exploitées par Entreprise Bénie Network SARL (RDC), avenue du Lac 15, quartier Himbi, Goma, Nord-Kivu.
+Les boutiques EB2N de Goma, Bukavu et Kinshasa sont exploitées par Entreprise Bénie Nation Network SARL (RDC), avenue du Lac 15, quartier Himbi, Goma, Nord-Kivu.
 
 - RCCM : CD/GOM/RCCM/00-B-00000
 - Identification nationale : 00-000-N00000X
@@ -32,9 +32,9 @@ Les boutiques EBN de Goma, Bukavu et Kinshasa sont exploitées par Entreprise B�
 
 ## Propriété intellectuelle
 
-La marque EBN Network, le logo, les textes et la structure du site sont la propriété de l'OOO « Entreprise Bénie Network ». Toute reproduction sans autorisation écrite est interdite.
+La marque EB2N, le logo, les textes et la structure du site sont la propriété de l'OOO « Entreprise Bénie Nation Network ». Toute reproduction sans autorisation écrite est interdite.
 
-Crédits photographiques : photos sous licence Unsplash (https://unsplash.com/license) et photos EBN.
+Crédits photographiques : photos sous licence Unsplash (https://unsplash.com/license) et photos EB2N.
 
 ## Données personnelles et cookies
 

@@ -110,7 +110,7 @@ export default function PortalLoginPage() {
         setLockedUntil(err.response.data.error.unlocksAt);
         setError('Compte bloqué. Réessayez dans quelques minutes.');
       } else if (code === 'CLIENT_NOT_ACTIVE') {
-        setError("Votre compte n'est pas encore activé. Contactez votre agent EBN Network.");
+        setError("Votre compte n'est pas encore activé. Contactez votre agent EB2N.");
       } else {
         const left = err?.response?.data?.error?.attemptsLeft;
         setError(
@@ -177,7 +177,7 @@ export default function PortalLoginPage() {
             Se connecter
           </button>
 
-          <p className="au-note">PIN oublié ? Contactez votre agent EBN ou votre boutique.</p>
+          <p className="au-note">PIN oublié ? Contactez votre agent EB2N ou votre boutique.</p>
           <p className="au-note" style={{ marginTop: 8 }}>
             En vous connectant, vous acceptez les <Link className="au-link" to="/legal/conditions">conditions générales</Link> et
             la <Link className="au-link" to="/legal/confidentialite">politique de confidentialité</Link>.

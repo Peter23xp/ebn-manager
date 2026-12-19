@@ -231,10 +231,10 @@ describe('PortalLoginPage', () => {
 
 describe('PortalHomePage', () => {
   describe('Layout', () => {
-    test('7 — PortalHeader affiché avec titre EBN Network', async () => {
+    test('7 — PortalHeader affiché avec titre EB2N', async () => {
       mockGetHomeData.mockResolvedValue(HOME_DATA);
       renderHome();
-      expect(screen.getByText('EBN Network')).toBeInTheDocument();
+      expect(screen.getByText('EB2N')).toBeInTheDocument();
     });
 
     test('8 — PortalNav : 4 onglets Accueil, Achats, Commissions, Filleuls', async () => {

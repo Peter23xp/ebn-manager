@@ -40,9 +40,9 @@ export default function NotFoundPage() {
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       <header className="nf-top">
-        <Link to="/" className="nf-brand" aria-label="EBN Network - Accueil">
+        <Link to="/" className="nf-brand" aria-label="EB2N - Accueil">
           <img src="/assets/logo-ebn.png" alt="" />
-          <span className="nf-brand-name">EBN <span>Network</span></span>
+          <span className="nf-brand-name">EB<span>2N</span></span>
         </Link>
       </header>
 

@@ -296,8 +296,8 @@ export default function RecuPage() {
             {/* En-tête */}
             <div className="text-center mb-1">
               <p>{sep}</p>
-              <p className="font-bold text-[14px]">EBN NETWORK</p>
-              <p>EBN Network {vente.site.nom}</p>
+              <p className="font-bold text-[14px]">EB2N</p>
+              <p>EB2N {vente.site.nom}</p>
               <p>{sep}</p>
             </div>
 
@@ -386,7 +386,7 @@ export default function RecuPage() {
             <div className="text-center">
               <p>Merci pour votre achat !</p>
               <p>Ce reçu est votre preuve d'achat.</p>
-              <p>EBN Network — Goma, RDC</p>
+              <p>EB2N — Goma, RDC</p>
             </div>
             <p>{sep}</p>
           </div>

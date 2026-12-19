@@ -74,7 +74,7 @@ export default function PortalHomePage() {
             Bonjour, {client?.prenom ?? displayName}
           </h1>
           <p className="mt-0.5 text-sm text-text-muted">
-            Bienvenue sur votre espace partenaire EBN
+            Bienvenue sur votre espace partenaire EB2N
           </p>
         </div>
 

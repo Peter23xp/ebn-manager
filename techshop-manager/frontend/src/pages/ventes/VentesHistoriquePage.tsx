@@ -74,7 +74,7 @@ function exportCSV(ventes: SalesListResponse['ventes']) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `ventes-ebn-network-${new Date().toISOString().slice(0, 7)}.csv`;
+  a.download = `ventes-eb2n-${new Date().toISOString().slice(0, 7)}.csv`;
   a.click();
   URL.revokeObjectURL(url);
 }

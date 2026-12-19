@@ -89,10 +89,10 @@ function ShareCodeCard({ codeParrain }: { codeParrain: string }) {
   }, [codeParrain]);
 
   const handleShare = useCallback(async () => {
-    const text = `Inscris-toi chez EBN Network avec mon matricule : ${codeParrain}`;
+    const text = `Inscris-toi chez EB2N avec mon matricule : ${codeParrain}`;
     if (typeof navigator.share === 'function') {
       try {
-        await navigator.share({ title: 'EBN Network — Matricule Parrain', text });
+        await navigator.share({ title: 'EB2N — Matricule Parrain', text });
       } catch { /* cancelled */ }
     } else {
       setShowDialog(true);
@@ -152,7 +152,7 @@ function ShareCodeCard({ codeParrain }: { codeParrain: string }) {
         </div>
 
         <p className="mt-3 text-center text-xs text-white/50">
-          Donnez ce matricule à vos contacts lors de leur inscription chez EBN Network.
+          Donnez ce matricule à vos contacts lors de leur inscription chez EB2N.
         </p>
       </div>
 
@@ -171,12 +171,12 @@ function ShareCodeCard({ codeParrain }: { codeParrain: string }) {
           >
             <p className="mb-3 font-bold text-primary">Partager votre matricule</p>
             <p className="mb-4 rounded-xl bg-bg p-3 text-sm text-text-muted">
-              Inscris-toi chez EBN Network avec mon matricule : <strong className="text-primary">{codeParrain}</strong>
+              Inscris-toi chez EB2N avec mon matricule : <strong className="text-primary">{codeParrain}</strong>
             </p>
             <button
               type="button"
               onClick={async () => {
-                await navigator.clipboard.writeText(`Inscris-toi chez EBN Network avec mon matricule : ${codeParrain}`);
+                await navigator.clipboard.writeText(`Inscris-toi chez EB2N avec mon matricule : ${codeParrain}`);
                 setShowDialog(false);
               }}
               className="h-11 w-full rounded-xl bg-[#1E3A5F] text-sm font-semibold text-white transition-colors hover:bg-[#13294b]"
@@ -221,7 +221,7 @@ function ReferralStatsCards({ nbActifs, nbTotal, gainsTotaux }: {
 function HowReferralWorks() {
   const steps = [
     { icon: Share2, title: 'Donnez votre code', desc: 'Partagez votre matricule avec vos futurs partenaires.' },
-    { icon: UserPlus, title: 'Votre ami s\'inscrit', desc: 'Il utilise votre matricule lors de son inscription au réseau EBN.' },
+    { icon: UserPlus, title: 'Votre ami s\'inscrit', desc: 'Il utilise votre matricule lors de son inscription au réseau EB2N.' },
     { icon: Gift, title: 'Vous recevez votre récompense', desc: 'Chaque progression matricielle valide peut créer une tranche de commission en attente, après la complétion des générations précédentes. Les positions déjà présentes sont prises en compte au déblocage. Après validation, la part immédiate est créditée ; la retenue devient restituable après 30 jours ouvrables, du lundi au samedi, hors jours fériés RDC. Le rang et les bonus restent liés à la complétion.' },
   ];
 

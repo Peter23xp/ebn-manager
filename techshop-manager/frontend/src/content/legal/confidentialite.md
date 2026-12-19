@@ -4,14 +4,14 @@ Dernière mise à jour : 3 novembre 2026 · Version 1.0
 
 ## 1. Introduction et champ d'application
 
-La présente politique explique comment OOO « Entreprise Bénie Network » (« EBN », « nous ») collecte, utilise et protège vos données personnelles lorsque vous :
+La présente politique explique comment OOO « Entreprise Bénie Nation Network » (« EB2N », « nous ») collecte, utilise et protège vos données personnelles lorsque vous :
 
-- visitez le site EBN Network ;
+- visitez le site EB2N ;
 - devenez membre du réseau et utilisez le portail membre ;
 - achetez des produits dans nos boutiques de Goma, Bukavu ou Kinshasa ;
-- travaillez pour EBN et utilisez l'espace employé (caisse, stocks, clients, rapports).
+- travaillez pour EB2N et utilisez l'espace employé (caisse, stocks, clients, rapports).
 
-L'opérateur des données personnelles est OOO « Entreprise Bénie Network », dont le siège social est situé ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie, OGRN 1027700000000, INN 7700000000. EBN est inscrite au registre des opérateurs de données personnelles tenu par Roskomnadzor sous le n° 77-00-000000.
+L'opérateur des données personnelles est OOO « Entreprise Bénie Nation Network », dont le siège social est situé ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie, OGRN 1027700000000, INN 7700000000. EB2N est inscrite au registre des opérateurs de données personnelles tenu par Roskomnadzor sous le n° 77-00-000000.
 
 Étant établis en Russie, nous appliquons la loi fédérale n° 152-FZ du 27 juillet 2006 « sur les données personnelles » à l'ensemble des traitements, y compris ceux qui concernent les membres résidant en République démocratique du Congo. Les dispositions de protection des données du Code du numérique congolais (ordonnance-loi n° 23/010 du 13 mars 2023) s'appliquent également aux traitements réalisés en RDC.
 
@@ -28,7 +28,7 @@ Une « donnée personnelle » est toute information qui permet de vous identifie
 - **Données financières** : commissions, solde du portefeuille, demandes de retrait, numéro mobile money utilisé pour les retraits et opérateur choisi. Nous ne conservons pas le code secret de votre compte mobile money.
 - **Authentification** : code PIN du portail, conservé uniquement sous forme chiffrée (hachée) ; nombre de tentatives de connexion.
 
-### Personnel EBN
+### Personnel EB2N
 
 - Nom, téléphone, adresse e-mail professionnelle, rôle, site de rattachement.
 - Mot de passe, conservé uniquement sous forme chiffrée (hachée).
@@ -53,7 +53,7 @@ Une « donnée personnelle » est toute information qui permet de vous identifie
 | Calculer et verser les commissions de parrainage, traiter les retraits | Exécution du contrat (point 5) |
 | Vous envoyer un SMS de bienvenue et les messages liés à votre compte | Exécution du contrat (point 5) |
 | Répondre à vos demandes de contact | Votre consentement, donné en envoyant le formulaire (point 1) |
-| Sécuriser les comptes (verrouillage après 5 essais, journaux) et prévenir la fraude | Intérêts légitimes d'EBN (point 7) |
+| Sécuriser les comptes (verrouillage après 5 essais, journaux) et prévenir la fraude | Intérêts légitimes d'EB2N (point 7) |
 | Tenir la comptabilité et répondre aux obligations fiscales | Obligation légale (point 2) |
 | Vous envoyer des informations commerciales | Consentement préalable, retirable à tout moment (art. 15) |
 
@@ -78,7 +78,7 @@ Nous ne vendons pas vos données et ne les louons à personne.
 Au sein du réseau, certaines informations sont visibles par d'autres personnes, uniquement dans la mesure nécessaire :
 
 - votre parrain voit votre nom, votre statut et votre position dans sa matrice ;
-- le personnel EBN de votre boutique accède à votre dossier pour vous servir ;
+- le personnel EB2N de votre boutique accède à votre dossier pour vous servir ;
 - vos coordonnées complètes et vos données financières ne sont pas visibles par les autres membres.
 
 ## 5. Durée de conservation
@@ -93,10 +93,10 @@ Au sein du réseau, certaines informations sont visibles par d'autres personnes,
 
 Vos données circulent entre la Russie (siège), la RDC (boutiques et équipes) et les pays où se trouvent nos prestataires : l'Allemagne (base de données), les États-Unis (hébergement de l'application, e-mails) et le Kenya (SMS).
 
-- Avant tout transfert transfrontalier, EBN le déclare à Roskomnadzor, conformément à l'article 12 de la loi 152-FZ.
+- Avant tout transfert transfrontalier, EB2N le déclare à Roskomnadzor, conformément à l'article 12 de la loi 152-FZ.
 - L'Allemagne est partie à la Convention 108 du Conseil de l'Europe et assure une protection adéquate des données.
-- Les transferts vers la RDC, le Kenya et les États-Unis sont nécessaires à l'exécution du contrat qui vous lie à EBN ; à défaut, ils reposent sur votre consentement écrit.
-- La loi impose d'enregistrer en Russie les données des citoyens russes (art. 18, partie 5). EBN ne collecte pas, à ce jour, de données de citoyens russes ; si cela devait changer, ces données seraient d'abord enregistrées dans des bases situées en Russie.
+- Les transferts vers la RDC, le Kenya et les États-Unis sont nécessaires à l'exécution du contrat qui vous lie à EB2N ; à défaut, ils reposent sur votre consentement écrit.
+- La loi impose d'enregistrer en Russie les données des citoyens russes (art. 18, partie 5). EB2N ne collecte pas, à ce jour, de données de citoyens russes ; si cela devait changer, ces données seraient d'abord enregistrées dans des bases situées en Russie.
 
 Vous pouvez obtenir une copie des garanties applicables en écrivant à bagalwatibuka182@gmail.com.
 
@@ -112,7 +112,7 @@ Nous mettons en œuvre des mesures raisonnables pour protéger vos données :
 
 Aucun système n'est parfaitement sûr. En cas de violation de données présentant un risque pour vos droits, nous en informerons Roskomnadzor dans les 24 heures, puis lui communiquerons les résultats de notre enquête dans les 72 heures (art. 21, partie 3.1, de la loi 152-FZ). Si le risque est élevé, nous vous préviendrons directement.
 
-Vous êtes responsable de la confidentialité de votre code PIN et de votre mot de passe. Ne les communiquez à personne, y compris à un membre du personnel EBN.
+Vous êtes responsable de la confidentialité de votre code PIN et de votre mot de passe. Ne les communiquez à personne, y compris à un membre du personnel EB2N.
 
 ## 8. Vos droits
 
@@ -125,7 +125,7 @@ Vous disposez des droits suivants sur vos données :
 - **Opposition à la prospection** : refuser à tout moment les messages commerciaux (art. 15).
 - **Décisions automatisées** : contester une décision fondée uniquement sur un traitement automatisé (art. 16).
 
-Pour exercer ces droits, écrivez à bagalwatibuka182@gmail.com ou adressez-vous à votre boutique EBN. Nous pourrons vous demander de prouver votre identité. Nous répondons dans un délai de 10 jours ouvrables, prolongeable une fois de 5 jours ouvrables par une notification motivée (art. 20).
+Pour exercer ces droits, écrivez à bagalwatibuka182@gmail.com ou adressez-vous à votre boutique EB2N. Nous pourrons vous demander de prouver votre identité. Nous répondons dans un délai de 10 jours ouvrables, prolongeable une fois de 5 jours ouvrables par une notification motivée (art. 20).
 
 Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir **Roskomnadzor** (Service fédéral de supervision des communications, des technologies de l'information et des médias de masse), https://rkn.gov.ru, ou le tribunal compétent (art. 17). Vous pouvez aussi vous adresser à l'autorité compétente de votre pays de résidence.
 
@@ -135,7 +135,7 @@ Nous utilisons uniquement les cookies et le stockage local strictement nécessai
 
 ## 10. Mineurs
 
-Le programme EBN est réservé aux personnes âgées d'au moins 18 ans. Nous ne collectons pas sciemment de données concernant des mineurs. Si vous pensez qu'un mineur nous a transmis des données, contactez-nous et nous les supprimerons.
+Le programme EB2N est réservé aux personnes âgées d'au moins 18 ans. Nous ne collectons pas sciemment de données concernant des mineurs. Si vous pensez qu'un mineur nous a transmis des données, contactez-nous et nous les supprimerons.
 
 ## 11. Modifications de cette politique
 
@@ -145,4 +145,4 @@ Nous pouvons mettre à jour cette politique, par exemple si nous changeons de pr
 
 - Questions sur vos données : bagalwatibuka182@gmail.com
 - Responsable de l'organisation du traitement des données personnelles (art. 22.1) : Séraphin Bagalwa, gérant
-- Adresse postale : OOO « Entreprise Bénie Network », ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie
+- Adresse postale : OOO « Entreprise Bénie Nation Network », ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie

@@ -3,7 +3,7 @@ import { SITE_NAME, SITE_URL, OG_IMAGE, SITE_DESCRIPTION } from '@/lib/site';
 
 interface PageSEOProps {
   title?: string;
-  /** Titre complet, sans le suffixe « | EBN Network » (page d'accueil). */
+  /** Titre complet, sans le suffixe « | EB2N » (page d'accueil). */
   fullTitle?: string;
   description?: string;
   canonical?: string;
@@ -42,7 +42,7 @@ export function PageSEO({
       <meta property="og:image:type"   content="image/png" />
       <meta property="og:image:width"  content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt"    content="EBN Network — Entreprise Bénie Network" />
+      <meta property="og:image:alt"    content="EB2N — Entreprise Bénie Nation Network" />
       <meta property="og:locale"       content="fr_FR" />
 
       {/* Twitter Card */}

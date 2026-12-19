@@ -139,17 +139,17 @@ Sitemap: ${SITE_URL}/sitemap.xml
 // llms.txt (https://llmstxt.org) : résumé du site destiné aux assistants IA.
 write(
   'llms.txt',
-  `# ${SITE_NAME} — Entreprise Bénie Network
+  `# ${SITE_NAME} — Entreprise Bénie Nation Network
 
-> Entreprise Bénie Network (EBN) est un réseau de marketing relationnel : boutiques à Goma, Bukavu et Kinshasa (République démocratique du Congo), siège social à ${SIEGE.libelle}. Les membres s'inscrivent en boutique, reçoivent une formation et progressent dans un plan de rémunération publié à 8 niveaux (de Builder à Crown Ambassadeur).
+> Entreprise Bénie Nation Network (EB2N) est un réseau de marketing relationnel : boutiques à Goma, Bukavu et Kinshasa (République démocratique du Congo), siège social à ${SIEGE.libelle}. Les membres s'inscrivent en boutique, reçoivent une formation et progressent dans un plan de rémunération publié à 8 niveaux (de Builder à Crown Ambassadeur).
 
 - Site officiel : ${SITE_URL}/
-- Contact : WhatsApp +243 974 752 784
+- Contact : WhatsApp +243 974 752 734
 - Langue : français
 
 ## Pages
 
-- [Accueil](${SITE_URL}/) : présentation d'EBN, implantations, offre, plan de carrière à 8 niveaux, témoignages, étapes d'adhésion et contact.
+- [Accueil](${SITE_URL}/) : présentation d'EB2N, implantations, offre, plan de carrière à 8 niveaux, témoignages, étapes d'adhésion et contact.
 ${LEGAL_SUMMARIES.map((d) => `- [${d.titre}](${SITE_URL}/legal/${d.slug}) : ${d.description}`).join('\n')}
 
 ## Espaces privés

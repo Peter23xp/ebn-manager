@@ -257,7 +257,7 @@ function SmsSection({ config, onSaved }: { config: AppConfig; onSaved: (msg: str
             <label className="form-label" htmlFor="sms-sender">
               Identifiant expéditeur (Sender ID)
             </label>
-            <input id="sms-sender" {...register('smsSenderId')} placeholder="EBN"
+            <input id="sms-sender" {...register('smsSenderId')} placeholder="EB2N"
               aria-invalid={!!errors.smsSenderId} aria-describedby={errors.smsSenderId ? 'sms-sender-hint sms-sender-error' : 'sms-sender-hint'} />
             <p id="sms-sender-hint" className="settings-description">11 caractères maximum.</p>
             {errors.smsSenderId && <p id="sms-sender-error" className="form-error">{errors.smsSenderId.message}</p>}

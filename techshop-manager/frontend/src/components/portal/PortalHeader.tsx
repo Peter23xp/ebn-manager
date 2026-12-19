@@ -9,7 +9,7 @@ interface PortalHeaderProps {
 }
 
 export function PortalHeader({
-  title = 'EBN Network',
+  title = 'EB2N',
   showBack = false,
   onBack,
 }: PortalHeaderProps) {

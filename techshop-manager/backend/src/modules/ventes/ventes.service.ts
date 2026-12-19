@@ -625,7 +625,7 @@ export class VentesService implements OnModuleInit {
 
     // Simulation d'envoi SMS (intégration réelle selon provider)
     const message =
-      `EBN Network: Reçu vente ${vente.numeroVente}. ` +
+      `EB2N: Reçu vente ${vente.numeroVente}. ` +
       `Montant: ${Number(vente.montantNet).toLocaleString('fr-FR')} CDF. Merci!`;
 
     // TODO: Implémenter l'appel API SMS réel selon smsApiKey/smsUsername

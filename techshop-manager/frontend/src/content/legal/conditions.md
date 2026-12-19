@@ -4,9 +4,9 @@ Dernière mise à jour : 3 novembre 2026 · Version 1.0
 
 ## 1. Définitions
 
-- **EBN**, **nous** : OOO « Entreprise Bénie Network », société à responsabilité limitée de droit russe (OOO), siège social ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie, OGRN 1027700000000, INN 7700000000.
-- **Service** : le site EBN Network, le portail membre, l'espace employé et les services rendus en boutique.
-- **Membre** : toute personne dont l'adhésion au réseau a été activée par EBN.
+- **EB2N**, **nous** : OOO « Entreprise Bénie Nation Network », société à responsabilité limitée de droit russe (OOO), siège social ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie, OGRN 1027700000000, INN 7700000000.
+- **Service** : le site EB2N, le portail membre, l'espace employé et les services rendus en boutique.
+- **Membre** : toute personne dont l'adhésion au réseau a été activée par EB2N.
 - **Compte** : l'accès personnel d'un membre (téléphone + code PIN) ou d'un employé (identifiant + mot de passe).
 - **Parrain** : le membre qui a présenté un nouveau membre au réseau.
 - **Filleul** : le membre présenté par un parrain.
@@ -21,18 +21,18 @@ En signant la fiche d'adhésion, en activant votre compte ou en utilisant le Ser
 Pour devenir membre, vous devez :
 
 - avoir au moins 18 ans et la capacité juridique de conclure un contrat ;
-- vous inscrire en personne dans une boutique EBN et fournir des informations exactes ;
+- vous inscrire en personne dans une boutique EB2N et fournir des informations exactes ;
 - résider dans un pays où le programme est proposé : République démocratique du Congo.
 
 ## 3. Adhésion et comptes
 
 ### 3.1 Étapes d'adhésion
 
-L'adhésion suit quatre étapes obligatoires, dans l'ordre : présentation (récit), formation, fiche d'adhésion, activation. Le compte n'est actif qu'après validation de l'activation par EBN.
+L'adhésion suit quatre étapes obligatoires, dans l'ordre : présentation (récit), formation, fiche d'adhésion, activation. Le compte n'est actif qu'après validation de l'activation par EB2N.
 
 ### 3.2 Conditions d'adhésion
 
-L'adhésion ne donne lieu à aucun droit d'entrée. Pour devenir membre officiel, il suffit d'acheter en boutique un ou plusieurs produits EBN totalisant **100 points**. Ces points sont inscrits sur votre fiche d'adhésion. Les produits achetés vous appartiennent, et la formation d'accueil est incluse.
+L'adhésion ne donne lieu à aucun droit d'entrée. Pour devenir membre officiel, il suffit d'acheter en boutique un ou plusieurs produits EB2N totalisant **100 points**. Ces points sont inscrits sur votre fiche d'adhésion. Les produits achetés vous appartiennent, et la formation d'accueil est incluse.
 
 ### 3.3 Sécurité du compte
 
@@ -49,7 +49,7 @@ Chaque membre ne peut détenir qu'un seul compte. Il est interdit de créer un c
 
 ### 4.1 Principe
 
-EBN est d'abord une activité de vente de produits et services réels. Le parrainage récompense le développement du réseau, mais ne remplace pas cette activité commerciale.
+EB2N est d'abord une activité de vente de produits et services réels. Le parrainage récompense le développement du réseau, mais ne remplace pas cette activité commerciale.
 
 ### 4.2 Barème
 
@@ -67,19 +67,19 @@ Chaque commission est répartie automatiquement :
 
 ### 4.4 Aucune garantie de revenu
 
-Les montants publiés sont des montants maximaux par niveau. Vos résultats dépendent de votre engagement et du développement de votre réseau. **EBN ne garantit aucun revenu.** Aucune commission n'est due du seul fait du recrutement d'une personne sans activation de son adhésion.
+Les montants publiés sont des montants maximaux par niveau. Vos résultats dépendent de votre engagement et du développement de votre réseau. **EB2N ne garantit aucun revenu.** Aucune commission n'est due du seul fait du recrutement d'une personne sans activation de son adhésion.
 
 ### 4.5 Bonus en nature
 
-Les bonus d'incitation (pagnes, kits alimentaires, équipements, véhicules, logement…) sont remis selon les modalités communiquées par EBN au moment où le niveau est atteint. EBN peut remplacer un bonus en nature par un bien d'une valeur équivalente si le bien prévu n'est plus disponible.
+Les bonus d'incitation (pagnes, kits alimentaires, équipements, véhicules, logement…) sont remis selon les modalités communiquées par EB2N au moment où le niveau est atteint. EB2N peut remplacer un bonus en nature par un bien d'une valeur équivalente si le bien prévu n'est plus disponible.
 
 ## 5. Retraits et paiements
 
 - Vous pouvez demander le retrait de la part retirable de votre portefeuille depuis le portail membre, par mobile money ou en espèces en boutique.
 - Les retraits par mobile money passent par notre prestataire de paiement (KPay) et l'opérateur que vous choisissez.
-- Délai de traitement : 72 heures ouvrées. Frais éventuels : aucuns frais EBN ; seuls les frais de l'opérateur mobile money s'appliquent. Montant minimum : aucun.
-- Vous êtes responsable de l'exactitude du numéro mobile money indiqué. EBN n'est pas responsable d'un paiement envoyé sur un numéro erroné que vous avez fourni.
-- EBN peut suspendre un retrait en cas de soupçon de fraude, le temps de la vérification, et vous en informe.
+- Délai de traitement : 72 heures ouvrées. Frais éventuels : aucuns frais EB2N ; seuls les frais de l'opérateur mobile money s'appliquent. Montant minimum : aucun.
+- Vous êtes responsable de l'exactitude du numéro mobile money indiqué. EB2N n'est pas responsable d'un paiement envoyé sur un numéro erroné que vous avez fourni.
+- EB2N peut suspendre un retrait en cas de soupçon de fraude, le temps de la vérification, et vous en informe.
 - Les achats en boutique sont payables selon les moyens acceptés par la boutique. Les prix sont affichés en francs congolais (CDF) ou en dollars américains (USD).
 - Retours et remboursements des produits : les produits non ouverts peuvent être échangés ou remboursés dans les 14 jours, sur présentation du reçu, sans préjudice de la garantie légale de conformité.
 
@@ -88,18 +88,18 @@ Les bonus d'incitation (pagnes, kits alimentaires, équipements, véhicules, log
 Il est interdit, notamment :
 
 - de faire des promesses de revenus garantis ou exagérés pour recruter des filleuls ;
-- de présenter EBN comme un placement financier ou un moyen de s'enrichir sans vendre de produits ;
+- de présenter EB2N comme un placement financier ou un moyen de s'enrichir sans vendre de produits ;
 - de créer de faux comptes ou des comptes « fantômes » ;
-- d'utiliser la marque, le logo ou les documents d'EBN sans autorisation ;
+- d'utiliser la marque, le logo ou les documents d'EB2N sans autorisation ;
 - d'accéder ou de tenter d'accéder aux données d'autres membres ;
 - de contourner les mesures de sécurité, d'extraire automatiquement des données ou de perturber le Service ;
 - d'utiliser le Service à des fins illégales.
 
-En cas de manquement, EBN peut suspendre ou résilier le compte, annuler les commissions obtenues de manière frauduleuse et, si nécessaire, engager des poursuites.
+En cas de manquement, EB2N peut suspendre ou résilier le compte, annuler les commissions obtenues de manière frauduleuse et, si nécessaire, engager des poursuites.
 
 ## 7. Propriété intellectuelle
 
-Le Service, la marque EBN Network, le logo, les textes, les documents de formation et le logiciel appartiennent à EBN ou à ses partenaires. Vous pouvez les utiliser uniquement dans le cadre de votre activité de membre et selon les consignes d'EBN. Toute autre reproduction est interdite sans accord écrit.
+Le Service, la marque EB2N, le logo, les textes, les documents de formation et le logiciel appartiennent à EB2N ou à ses partenaires. Vous pouvez les utiliser uniquement dans le cadre de votre activité de membre et selon les consignes d'EB2N. Toute autre reproduction est interdite sans accord écrit.
 
 ## 8. Résiliation
 
@@ -107,9 +107,9 @@ Le Service, la marque EBN Network, le logo, les textes, les documents de formati
 
 Vous pouvez quitter le réseau à tout moment en le signalant à votre boutique ou par écrit à bagalwatibuka182@gmail.com. La part retirable de votre portefeuille reste payable selon l'article 5. Le sort de la part réinvestie : les lots déjà libérés sont versés sur la part retirable ; la part encore bloquée reste affectée au réseau et n'est pas remboursable.
 
-### 8.2 Par EBN
+### 8.2 Par EB2N
 
-EBN peut suspendre ou résilier un compte en cas de manquement grave aux présentes conditions, de fraude ou d'obligation légale. Sauf urgence, EBN vous informe des motifs et vous permet de présenter vos observations.
+EB2N peut suspendre ou résilier un compte en cas de manquement grave aux présentes conditions, de fraude ou d'obligation légale. Sauf urgence, EB2N vous informe des motifs et vous permet de présenter vos observations.
 
 ### 8.3 Effets
 
@@ -117,7 +117,7 @@ Après la résiliation, l'accès au portail est fermé. Vos données sont conser
 
 ## 9. Garanties
 
-Le Service est fourni « en l'état ». EBN fait ses meilleurs efforts pour qu'il soit disponible et fiable, mais ne garantit pas un fonctionnement sans interruption ni erreur, notamment en cas de coupure du réseau internet ou mobile. L'application conserve certaines opérations hors-ligne et les synchronise au retour de la connexion.
+Le Service est fourni « en l'état ». EB2N fait ses meilleurs efforts pour qu'il soit disponible et fiable, mais ne garantit pas un fonctionnement sans interruption ni erreur, notamment en cas de coupure du réseau internet ou mobile. L'application conserve certaines opérations hors-ligne et les synchronise au retour de la connexion.
 
 Rien dans les présentes conditions ne limite les garanties légales dont vous bénéficiez en tant que consommateur sur les produits achetés.
 
@@ -125,18 +125,18 @@ Rien dans les présentes conditions ne limite les garanties légales dont vous b
 
 Dans la mesure permise par la loi :
 
-- EBN n'est pas responsable des dommages indirects (perte de chance, manque à gagner) liés à l'utilisation du Service ;
-- la responsabilité d'EBN est limitée au montant des sommes que vous avez versées à EBN au cours des 12 derniers mois.
+- EB2N n'est pas responsable des dommages indirects (perte de chance, manque à gagner) liés à l'utilisation du Service ;
+- la responsabilité d'EB2N est limitée au montant des sommes que vous avez versées à EB2N au cours des 12 derniers mois.
 
-Ces limites ne s'appliquent pas en cas de faute intentionnelle ou de faute lourde d'EBN, de dommage corporel, ni lorsque la loi interdit de les écarter.
+Ces limites ne s'appliquent pas en cas de faute intentionnelle ou de faute lourde d'EB2N, de dommage corporel, ni lorsque la loi interdit de les écarter.
 
 ## 11. Indemnisation
 
-Vous vous engagez à indemniser EBN des conséquences d'une réclamation d'un tiers résultant de votre violation des présentes conditions, notamment de promesses trompeuses faites en son nom.
+Vous vous engagez à indemniser EB2N des conséquences d'une réclamation d'un tiers résultant de votre violation des présentes conditions, notamment de promesses trompeuses faites en son nom.
 
 ## 12. Modification des conditions
 
-EBN peut modifier ces conditions, par exemple pour faire évoluer le barème. Les nouvelles conditions vous sont communiquées au moins 30 jours avant leur entrée en vigueur, par SMS, par e-mail ou dans le portail membre. Les commissions déjà acquises ne sont pas affectées. Si vous refusez les nouvelles conditions, vous pouvez quitter le réseau selon l'article 8.1.
+EB2N peut modifier ces conditions, par exemple pour faire évoluer le barème. Les nouvelles conditions vous sont communiquées au moins 30 jours avant leur entrée en vigueur, par SMS, par e-mail ou dans le portail membre. Les commissions déjà acquises ne sont pas affectées. Si vous refusez les nouvelles conditions, vous pouvez quitter le réseau selon l'article 8.1.
 
 ## 13. Droit applicable et litiges
 
@@ -150,6 +150,6 @@ Si une clause est jugée nulle ou inapplicable, les autres clauses restent en vi
 
 ## 15. Contact et réclamations
 
-- Réclamations : bagalwatibuka182@gmail.com, ou auprès de votre boutique EBN. Nous accusons réception sous 5 jours ouvrés et répondons sous 30 jours.
-- Courrier : OOO « Entreprise Bénie Network », ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie.
-- WhatsApp : +243 974 752 784.
+- Réclamations : bagalwatibuka182@gmail.com, ou auprès de votre boutique EB2N. Nous accusons réception sous 5 jours ouvrés et répondons sous 30 jours.
+- Courrier : OOO « Entreprise Bénie Nation Network », ulitsa Torgovaïa 24, 101000 Moscou, Fédération de Russie.
+- WhatsApp : +243 974 752 734.
